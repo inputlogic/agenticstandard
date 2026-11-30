@@ -1,0 +1,9 @@
+:HL["/_next/static/chunks/1qvmv86tc0-jh.css","style"]
+:HL["/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/1nxfaral82g-c.css","style"]
+:HL["/_next/static/chunks/1xrbhzf3l8llr.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"construction","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"industries","h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"(site)","h":131184,"c":"$Q2"}]]
+0:{"b":"raQfvvlq-i1M6h1LWMO3-","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}

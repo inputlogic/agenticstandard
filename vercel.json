@@ -1,12 +1,126 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "installCommand": "echo 'static site - no install'",
-  "buildCommand": "echo 'static site - no build'",
-  "outputDirectory": "frontier-site",
+  "installCommand": "echo \"static site - no install\"",
+  "buildCommand": "echo \"static site - no build\"",
+  "outputDirectory": "site",
+  "trailingSlash": true,
   "redirects": [
-    { "source": "/industries/saas", "destination": "/industries/audit", "permanent": true }
+    {
+      "source": "/read",
+      "destination": "/free/",
+      "permanent": true
+    },
+    {
+      "source": "/read/",
+      "destination": "/free/",
+      "permanent": true
+    },
+    {
+      "source": "/read/:path*",
+      "destination": "/free/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/standard",
+      "destination": "/free/standard/",
+      "permanent": true
+    },
+    {
+      "source": "/standard/",
+      "destination": "/free/standard/",
+      "permanent": true
+    },
+    {
+      "source": "/foundation",
+      "destination": "/how-it-works/",
+      "permanent": true
+    },
+    {
+      "source": "/foundation/",
+      "destination": "/how-it-works/",
+      "permanent": true
+    },
+    {
+      "source": "/continuum",
+      "destination": "/how-it-works/",
+      "permanent": true
+    },
+    {
+      "source": "/continuum/",
+      "destination": "/how-it-works/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-deployment-blueprint",
+      "destination": "/free/blueprint/",
+      "permanent": true
+    },
+    {
+      "source": "/agent-deployment-blueprint/",
+      "destination": "/free/blueprint/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/oilgas",
+      "destination": "/industries/energy/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/oilgas/",
+      "destination": "/industries/energy/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/healthops",
+      "destination": "/industries/healthcare/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/healthops/",
+      "destination": "/industries/healthcare/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/ecommerce",
+      "destination": "/industries/retail/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/ecommerce/",
+      "destination": "/industries/retail/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/:old(agencies|audit|saas|engineering|fieldservices|finops|services|case-builder-morning|exception-scout|exception-scout-shift|floor-clerk-shop|knot-finder-graph|roundsman-field|shift-reporter-morning|takeoff-clerk-desk)",
+      "destination": "/industries/",
+      "permanent": true
+    },
+    {
+      "source": "/industries/:old(agencies|audit|saas|engineering|fieldservices|finops|services|case-builder-morning|exception-scout|exception-scout-shift|floor-clerk-shop|knot-finder-graph|roundsman-field|shift-reporter-morning|takeoff-clerk-desk)/",
+      "destination": "/industries/",
+      "permanent": true
+    }
   ],
-  "cleanUrls": true,
-  "trailingSlash": false
+  "headers": [
+    {
+      "source": "/_next/static/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    }
+  ]
 }

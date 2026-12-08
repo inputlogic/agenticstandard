@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Ffree\u002Farchitecture\u002F[id]","\u002Findustries\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

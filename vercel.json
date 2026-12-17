@@ -52,16 +52,6 @@
       "permanent": true
     },
     {
-      "source": "/about",
-      "destination": "/",
-      "permanent": true
-    },
-    {
-      "source": "/about/",
-      "destination": "/",
-      "permanent": true
-    },
-    {
       "source": "/agent-deployment-blueprint",
       "destination": "/free/blueprint/",
       "permanent": true
